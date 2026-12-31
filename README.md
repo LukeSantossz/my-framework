@@ -12,6 +12,8 @@ Evaluating this repository takes a clone, a Go toolchain and two commands: see [
 
 `mf check` run from a clone of this repository, built from `main`.
 
+The same run is online with nothing to clone: a [Hugging Face Space](https://huggingface.co/spaces/Luke254/my-framework-demo) replays `mf version`, a passing `mf check`, and a failing-gate example, recorded from `mf v0.8.0`.
+
 ## What It Does
 
 - **Spec before code.** A spec under `docs/specs/` passes the Spec Gate before implementation starts.
