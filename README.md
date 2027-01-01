@@ -14,6 +14,8 @@ Evaluating this repository takes a clone, a Go toolchain and two commands: see [
 
 A static demo on [Hugging Face](https://huggingface.co/spaces/Luke254/my-framework-demo) shows recorded output from `mf v0.8.0`: `mf version`, a passing `mf check`, and a failing-gate example.
 
+**Portfolio:** [More projects by Lucas Gonçalves](https://lukesz-portifolio.vercel.app/#work)
+
 ## What It Does
 
 - **Spec before code.** A spec under `docs/specs/` passes the Spec Gate before implementation starts.
